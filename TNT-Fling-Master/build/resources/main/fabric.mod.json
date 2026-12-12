@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "tntflingmaster",
+  "version": "2.0.0",
+  "name": "TNT FLING MASTER",
+  "description": "Manual TNT trajectory and target guidance.",
+  "authors": [
+    "EmJexi"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.tntflingmaster.TntFlingMasterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
